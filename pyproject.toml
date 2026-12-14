@@ -1,6 +1,6 @@
 [project]
 name = "ha-nibe-service-usb"
-version = "0.2.0"
+version = "0.2.1"
 description = "Home Assistant custom integration for the nibe-service-usb gateway"
 requires-python = ">=3.13"
 
